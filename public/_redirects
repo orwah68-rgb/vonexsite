@@ -1,0 +1,93 @@
+# Vonex Business Solutions — Netlify redirects
+# Every page is prerendered to its own HTML file (e.g. /about -> about.html),
+# so no "send everything to index.html" rule is needed. Unknown URLs get the
+# real 404 page (404.html) with a 404 status, which fixes "Soft 404" reports.
+
+########################################
+# www -> non-www (Netlify also forces HTTPS)
+########################################
+https://www.vonex.ca/*    https://vonex.ca/:splat    301!
+http://www.vonex.ca/*     https://vonex.ca/:splat    301!
+
+# Duplicate homepage address -> clean root (forced because the file exists)
+/index.html    /    301!
+
+########################################
+# Old site URLs -> current pages
+########################################
+
+# Search Console soft 404 / old addresses (Dec 2026)
+/office-equipment/konica-minolta                      /office-equipment       301
+/service-areas                                        /services               301
+/service-areas/                                       /services               301
+/kyocera-authorized-                                  /kyocera-authorized-dealer-saskatoon  301
+/hp-authorized-dealer-saskatchewan                    /hp-printer-service-saskatoon         301
+/hp-authorized-dealer-saskatchewan/                   /hp-printer-service-saskatoon         301
+/about-us.html                                        /about                  301
+/saskatoon-services.html                              /services               301
+/saskatoon-it-support.html                            /it-managed-services    301
+/saskatchewan-ink-and-toner.html                      /ink-toner              301
+/saskatoon-free-print-assessment-in-saskatoon.html    /contact                301
+/saskatoon-managed-print-services.html                /managed-print          301
+/saskatoon-printer-service-repair.html                /repairs                301
+/saskatoon-ink-toner-cartridge.html                   /ink-toner              301
+/saskatoon-copier-leases-rentals.html                 /lease-rental           301
+/contact-us.html                                      /contact                301
+/xerox.html                                           /brands                 301
+/ink-toner-recycling.html                             /ink-toner              301
+/lenvosaskatoon.html                                  /brands                 301
+/lexmark-saskatoon.html                               /lexmark-printer-service-saskatoon    301
+/kyocera-authorized-dealer-Saskatchewan               /kyocera-authorized-dealer-saskatoon  301
+/kyocera-authorized-dealer-saskatchewan               /kyocera-authorized-dealer-saskatoon  301
+/supplies                                             /ink-toner              301
+/office-equipment/*                                   /office-equipment       301
+/ecollaser-vs-vonex-business-solutions/*              /blog                   301
+/uploads/*                                            /                       301
+
+########################################
+# Trailing-slash versions -> canonical URL (one hop, no loops)
+########################################
+/services/                                           /services                                           301
+/brands/                                             /brands                                             301
+/ink-toner/                                          /ink-toner                                          301
+/lease-rental/                                       /lease-rental                                       301
+/repairs/                                            /repairs                                            301
+/managed-print/                                      /managed-print                                      301
+/office-equipment/                                   /office-equipment                                   301
+/it-managed-services/                                /it-managed-services                                301
+/kyocera-authorized-dealer-saskatoon/                /kyocera-authorized-dealer-saskatoon                301
+/kyocera-managed-print-services-saskatoon/           /kyocera-managed-print-services-saskatoon           301
+/printer-repair-saskatoon/                           /printer-repair-saskatoon                           301
+/copier-service-saskatoon/                           /copier-service-saskatoon                           301
+/hp-printer-service-saskatoon/                       /hp-printer-service-saskatoon                       301
+/lexmark-printer-service-saskatoon/                  /lexmark-printer-service-saskatoon                  301
+/printer-maintenance-contract-saskatoon/             /printer-maintenance-contract-saskatoon             301
+/printer-repair-regina/                              /printer-repair-regina                              301
+/copier-service-regina/                              /copier-service-regina                              301
+/toner-supplier-regina/                              /toner-supplier-regina                              301
+/about/                                              /about                                              301
+/contact/                                            /contact                                            301
+/blog/                                               /blog                                               301
+/blog/signs-business-needs-managed-print-services/   /blog/signs-business-needs-managed-print-services   301
+/blog/emergency-printer-repair-guide/                /blog/emergency-printer-repair-guide                301
+/blog/law-firm-printer-leasing-managed-print/        /blog/law-firm-printer-leasing-managed-print        301
+/blog/medical-clinic-printer-leasing-managed-print/  /blog/medical-clinic-printer-leasing-managed-print  301
+/blog/smb-printer-leasing-managed-print-guide/       /blog/smb-printer-leasing-managed-print-guide       301
+/blog/konica-minolta-vs-hp-printer-comparison/       /blog/konica-minolta-vs-hp-printer-comparison       301
+/blog/reduce-printing-costs-saskatchewan-business/   /blog/reduce-printing-costs-saskatchewan-business   301
+/blog/complete-printer-maintenance-guide/            /blog/complete-printer-maintenance-guide            301
+/blog/toner-vs-ink-business-guide/                   /blog/toner-vs-ink-business-guide                   301
+/copier-leasing-saskatoon/                           /copier-leasing-saskatoon                           301
+/copier-leasing-regina/                              /copier-leasing-regina                              301
+/used-copiers-saskatoon/                             /used-copiers-saskatoon                              301
+/kyocera-products/                                   /kyocera-products                                    301
+/managed-print-services-saskatoon/                   /managed-print-services-saskatoon                    301
+/toner-supplier-saskatoon/                           /toner-supplier-saskatoon                            301
+/konica-minolta-copier-repair/                       /konica-minolta-copier-repair                        301
+/canon-printer-repair/                               /canon-printer-repair                                301
+/switch-copier-provider/                             /switch-copier-provider                              301
+/blog/kyocera-vs-konica-minolta/                     /blog/kyocera-vs-konica-minolta                      301
+/blog/konica-minolta-vs-canon/                       /blog/konica-minolta-vs-canon                        301
+/managed-print-services-regina/                      /managed-print-services-regina                      301
+/brother-printers-saskatoon/                        /brother-printers-saskatoon                         301
+/get-a-quote/                                        /get-a-quote                                        301

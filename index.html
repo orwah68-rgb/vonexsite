@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="google-site-verification" content="3sHWQ58DbcYnaeVdqMVw1Hh9dlQKOrdsxCWtFDW_OF0" />
+    <link rel="icon" type="image/png" href="/2.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Geographic -->
+    <meta name="geo.region" content="CA-SK" />
+    <meta name="geo.placename" content="Saskatoon, Saskatchewan" />
+    <meta name="geo.position" content="52.1332;-106.6700" />
+    <meta name="ICBM" content="52.1332, -106.6700" />
+    <meta name="language" content="en-CA" />
+    <!-- All SEO tags (title, description, canonical, robots, OG, schema) are injected per-page by prerender.js -->
+    <!-- Fonts (non-blocking) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="preload"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7XYED2GPPK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-7XYED2GPPK');
+    </script>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:site_name" content="Vonex Business Solutions" />
+    <meta property="og:locale" content="en_CA" />
+    <meta name="theme-color" content="#1e3a8a" />
+  </head>
+  <body>
+    <!--
+      Hidden copy of the site's lead form so Netlify Forms detects it at deploy
+      time. The React forms post to this form name ("quote-request").
+      Submissions: Netlify dashboard > Forms. Turn on email notifications there
+      (Site configuration > Notifications > Emails and webhooks > Form submission).
+    -->
+    <form name="quote-request" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="bot-field" />
+      <input type="text" name="source" />
+      <input type="text" name="page" />
+      <input type="text" name="name" />
+      <input type="text" name="company" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="city" />
+      <input type="text" name="service" />
+      <input type="text" name="services_needed" />
+      <input type="text" name="devices" />
+      <input type="text" name="volume" />
+      <input type="text" name="brands" />
+      <input type="text" name="lease_end" />
+      <input type="text" name="current_provider" />
+      <textarea name="message"></textarea>
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

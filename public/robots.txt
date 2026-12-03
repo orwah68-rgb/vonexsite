@@ -1,0 +1,96 @@
+# Vonex Business Solutions — robots.txt
+# Allow all crawlers
+User-agent: *
+Disallow: /contact?service=
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+# IMPORTANT: Do NOT block /assets/ — Google needs JS & CSS to render React pages.
+# Blocking /assets/ causes soft 404s and "crawled but not indexed" errors.
+Sitemap: https://vonex.ca/sitemap.xml
+
+# Major search engines
+User-agent: Googlebot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: Bingbot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: Slurp
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+# AI crawlers
+User-agent: GPTBot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: anthropic-ai
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: Claude-Web
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: Google-Extended
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: Applebot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: FacebookBot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: Amazonbot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: cohere-ai
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
+
+User-agent: Diffbot
+Disallow: /contact?service=
+Disallow: /admin/
+Disallow: /private/
+Allow: /
