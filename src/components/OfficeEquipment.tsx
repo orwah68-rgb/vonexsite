@@ -13,10 +13,10 @@ const lineup = [
     tag: "Printers & Compact MFPs",
     tagColor: "bg-primary-100 text-primary-700",
     headline: "Reliable Everyday Printing for Small Teams",
-    desc: "ECOSYS laser printers and compact multifunction devices are built for offices that print daily documents, invoices, and reports. Industry-leading cost per page, long-life components, and minimal service requirements.",
+    desc: "ECOSYS laser printers and compact multifunction devices are built for offices that print daily documents, invoices, and reports. Long-life components mean fewer parts to replace.",
     specs: [
       "Print, copy, scan & fax in one device",
-      "Low cost per page",
+      "Duplex printing",
       "Long-life toner & drum — fewer replacements",
       "Compact footprint, network & mobile ready",
       "Energy Star certified"
@@ -50,7 +50,7 @@ const lineup = [
       "Production-speed colour printing",
       "Professional colour accuracy & finishing",
       "Secure print release & data security features for clinics and law offices",
-      "Heavy-duty duty cycles for millions of pages",
+      "Built for high-volume printing",
       "Advanced document management integration"
     ],
     idealFor: "50+ staff · High volume · Law firms, medical, government, print shops",
@@ -238,8 +238,8 @@ export default function OfficeEquipment() {
               Why Saskatoon & Regina Businesses Choose Kyocera
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              We carry HP, Lexmark, and Brother — but Kyocera ECOSYS photocopiers and multifunction
-              devices consistently deliver the best total cost of ownership for Saskatoon and Regina offices.
+              Kyocera ECOSYS photocopiers and multifunction devices, supplied and serviced
+              from Saskatoon.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -433,7 +433,7 @@ export default function OfficeEquipment() {
       <div className="py-10 border-t border-gray-100">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-gray-600 mb-4 text-sm">
-            We're also an authorized dealer for <strong>HP, Xerox and Zebra</strong>, and we service every other major brand, including <strong>Canon, Konica Minolta, Xerox, Lexmark</strong> and <strong>Brother</strong> printers and multifunction devices.
+            We're also an authorized dealer for <strong>HP, Xerox and Zebra</strong>, and we service every other major brand, including <strong>Canon, Konica Minolta, Lexmark</strong> and <strong>Brother</strong> printers and multifunction devices.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {["HP", "Lexmark", "Brother", "Xerox"].map((brand) => (

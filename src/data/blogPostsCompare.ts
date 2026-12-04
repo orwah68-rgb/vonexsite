@@ -11,7 +11,7 @@ export const kyoceraVsKonica = `
 
 <h2>The short answer</h2>
 <ul>
-<li><strong>Kyocera</strong> (ECOSYS printers and TASKalfa copiers) is built around long-life components and low running costs. It is a strong choice for offices that want dependable everyday printing, copying and scanning at the lowest cost per page.</li>
+<li><strong>Kyocera</strong> (ECOSYS printers and TASKalfa copiers) is built around long-life components and low running costs. It is a strong choice for offices that want dependable everyday printing, copying and scanning with few consumables.</li>
 <li><strong>Konica Minolta</strong> (bizhub copiers) is strong on colour quality, finishing options and high-volume scanning. It suits offices that produce a lot of colour material or need booklet-making and other finishing.</li>
 </ul>
 <p>Both brands make good business equipment. For most offices, the bigger difference is the local service behind the machine.</p>
@@ -47,7 +47,7 @@ export const kyoceraVsKonica = `
 
 <h2>Which should you choose?</h2>
 <ul>
-<li><strong>Lowest running cost for everyday printing, copying and scanning:</strong> Kyocera.</li>
+<li><strong>Everyday printing, copying and scanning with long-life components:</strong> Kyocera.</li>
 <li><strong>Lots of colour, booklets or finishing:</strong> Konica Minolta, or a Kyocera TASKalfa colour model with the right finisher — compare both.</li>
 <li><strong>You already have a bizhub that works well:</strong> keep it on a service plan until it no longer makes sense to repair.</li>
 </ul>
@@ -94,7 +94,7 @@ export const konicaVsCanon = `
 </table>
 
 <h2>Also worth comparing</h2>
-<p>If your priority is the lowest running cost for everyday printing, also look at Kyocera. Many Kyocera models use long-life components, so the toner cartridge is often the only regular consumable. See our <a href="/blog/kyocera-vs-konica-minolta">Kyocera vs Konica Minolta</a> comparison.</p>
+<p>If running cost for everyday printing is your priority, also look at Kyocera. Many Kyocera models use long-life components, so the toner cartridge is often the only regular consumable. See our <a href="/blog/kyocera-vs-konica-minolta">Kyocera vs Konica Minolta</a> comparison.</p>
 
 ${faqHtml('/blog/konica-minolta-vs-canon')}
 `;

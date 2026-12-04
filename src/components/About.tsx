@@ -3,7 +3,7 @@ import PageHero from './PageHero';
 import { Award, Clock, MapPin, Wrench } from 'lucide-react';
 
 const stats = [
-  { icon: MapPin, number: "2023",     label: "Founded in Saskatoon" },
+  { icon: MapPin, number: "Saskatoon", label: "Locally Owned" },
   { icon: Award,  number: "4 Brands", label: "Authorized: Kyocera, HP, Xerox, Zebra" },
   { icon: Clock,  number: "Same Business Day", label: "Saskatoon Service Clients" },
   { icon: Wrench, number: "All Brands", label: "Serviced" }
@@ -13,7 +13,7 @@ export default function About() {
   return (
     <>
       <PageHero
-        eyebrow="Locally owned in Saskatoon since 2023"
+        eyebrow="Locally owned in Saskatoon"
         title="About Vonex Business Solutions"
         subtitle="We sell, lease, rent and repair office printers, copiers and multifunction devices, supply genuine ink and toner, and offer managed print and IT services to businesses in Saskatoon and Regina."
         ctaLabel="Contact Us"

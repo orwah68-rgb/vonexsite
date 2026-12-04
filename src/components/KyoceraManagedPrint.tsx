@@ -30,8 +30,8 @@ const mpsFeatures = [
 ];
 
 const benefitBullets = [
-  "Lower total cost of ownership with Kyocera's long-life components",
-  "Reduced printing costs compared to managing devices separately",
+  "Kyocera long-life components, so fewer parts to replace",
+  "Devices, toner and service managed together",
   "Fewer interruptions and less downtime across your office",
   "Predictable monthly costs and easier budgeting",
   "Centralized reporting on usage and waste",
@@ -326,7 +326,7 @@ export default function KyoceraManagedPrint() {
       <PageHero
         eyebrow="Kyocera Managed Print · Saskatoon"
         title="Kyocera Managed Print Services in Saskatoon"
-        subtitle="Predictable monthly costs, lower total cost of ownership and fast local service with Kyocera ECOSYS systems. Vonex manages your printing so you can focus on your business."
+        subtitle="Predictable monthly costs, long-life components and fast local service with Kyocera ECOSYS systems. Vonex manages your printing so you can focus on your business."
         ctaLabel="Get a Free Print Audit"
         ctaHref="#request-quote"
         points={['Locally owned in Saskatoon', 'Fast local repair in Saskatoon', 'Automatic toner delivery', 'Authorized Kyocera dealer']}
@@ -483,8 +483,8 @@ export default function KyoceraManagedPrint() {
               Why Kyocera ECOSYS Is Ideal for Managed Print
             </h2>
             <p className="text-xl text-gray-600 text-center max-w-3xl mx-auto leading-relaxed mb-12">
-              Kyocera ECOSYS (Eco Compatibility Utility System) technology is designed for sustainability and
-              low total cost of ownership, making it the ideal foundation for managed print services.
+              Kyocera ECOSYS (Eco Compatibility Utility System) technology is designed around long-life
+              components, making it a strong foundation for managed print services.
             </p>
             <div className="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto mb-10">
               {ecosysPoints.map((p, i) => (

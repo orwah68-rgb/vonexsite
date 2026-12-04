@@ -1,8 +1,10 @@
 import React from 'react';
 import { Phone, Mail, MapPin, Facebook, Twitter, Linkedin, Clock, ShoppingCart } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 
 export default function Footer() {
+  // The contact page shows hours in its own block; do not repeat them here.
+  const showHours = useLocation().pathname.replace(/\/$/, '') !== '/contact';
   return (
     <footer className="bg-gray-900 text-white">
       <div className="container-custom py-20">
@@ -207,7 +209,6 @@ export default function Footer() {
                   >
                     (306) 881-0341
                   </a>
-                  <div className="text-gray-400 text-sm">Mon–Fri, 8 AM – 5 PM</div>
                 </div>
               </div>
               <div className="flex items-start space-x-4">
@@ -236,6 +237,7 @@ export default function Footer() {
                 </div>
               </div>
               
+              {showHours && (<>
               <h4 className="font-bold text-white mb-3 flex items-center">
                 <Clock className="h-5 w-5 mr-2 text-primary-400" />
                 Business Hours
@@ -244,6 +246,7 @@ export default function Footer() {
                 <div>Monday – Friday: 8:00 AM – 5:00 PM</div>
                 <div>Saturday – Sunday: Closed</div>
               </div>
+              </>)}
             </div>
           </div>
         </div>
@@ -254,12 +257,12 @@ export default function Footer() {
             { city: 'Saskatoon', links: [
               ['Copier Leasing', '/copier-leasing-saskatoon'], ['Printer Repair', '/printer-repair-saskatoon'],
               ['Copier Service', '/copier-service-saskatoon'], ['Managed Print', '/managed-print-services-saskatoon'],
-              ['Toner & Ink', '/toner-supplier-saskatoon'],
+              ['Toner & Ink', '/toner-supplier-saskatoon'], ['Office Equipment', '/saskatoon-office-equipment'],
             ] },
             { city: 'Regina', links: [
               ['Copier Leasing', '/copier-leasing-regina'], ['Printer Repair', '/printer-repair-regina'],
               ['Copier Service', '/copier-service-regina'], ['Managed Print', '/managed-print-services-regina'],
-              ['Toner & Ink', '/toner-supplier-regina'],
+              ['Toner & Ink', '/toner-supplier-regina'], ['Office Equipment', '/regina-office-equipment'],
             ] },
           ].map((c) => (
             <p key={c.city} className="text-gray-400 leading-relaxed">

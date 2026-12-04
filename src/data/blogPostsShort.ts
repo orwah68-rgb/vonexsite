@@ -97,7 +97,7 @@ export const konicaVsHp = `
 <ul>
 <li><strong>Busy central copier, lots of copying and scanning, some colour:</strong> a Konica Minolta bizhub or a comparable A3 multifunction device.</li>
 <li><strong>Mostly printing from computers, several small teams:</strong> HP LaserJet Pro or Enterprise devices placed near each team.</li>
-<li><strong>Lowest running cost for everyday black-and-white printing:</strong> also compare Kyocera ECOSYS, which is designed around long-life components and low cost per page.</li>
+<li><strong>Running cost for everyday black-and-white printing:</strong> also compare Kyocera ECOSYS, which is designed around long-life components and low cost per page.</li>
 </ul>
 
 <h2>How Vonex can help</h2>

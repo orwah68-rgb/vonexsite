@@ -1,6 +1,6 @@
 # Vonex Business Solutions
 
-> Vonex Business Solutions (vonex.ca) is a locally owned company in Saskatoon, Saskatchewan, founded in 2023.
+> Vonex Business Solutions (vonex.ca) is a locally owned company in Saskatoon, Saskatchewan.
 > Authorized Kyocera, HP, Xerox and Zebra dealer. Sells, leases and rents office printers, photocopiers and
 > multifunction devices, repairs all major brands, and offers managed print and IT services in Saskatoon and Regina.
 > shop.vonex.ca is Vonex's online store for genuine ink, toner and office supplies.
@@ -108,7 +108,7 @@ Leases at Vonex typically run 36, 48 or 60 months. Larger copiers cost more. Ser
 **Is Vonex an authorized Kyocera dealer?**
 Yes. Vonex is an authorized dealer for Kyocera, HP, Xerox and Zebra.
 
-**Does Vonex repair brands other than Kyocera and HP?**
+**Which brands does Vonex repair?**
 Yes. Vonex repairs every major brand, including Canon, Konica Minolta, Xerox, Toshiba, Lexmark and Brother.
 
 **Does Vonex serve medical clinics and law firms?**

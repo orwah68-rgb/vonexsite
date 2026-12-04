@@ -116,7 +116,7 @@ export const pageFaqs = {
     { q: 'Can you repair printers and copiers on site in Saskatoon?', a: 'Yes. We repair all major brands on site, including Konica Minolta, Xerox, Canon, Kyocera, HP and Lexmark. Service clients in Saskatoon get same-business-day service.' },
     { q: 'Can I lease or rent instead of buying?', a: 'Yes. Leases run 36, 48 or 60 months on new or refurbished equipment, and short-term rentals run from 1 day to 12 months.' },
     { q: 'Do you sell refurbished equipment?', a: 'Yes. Refurbished printers, copiers and scanners come with a 90-day warranty.' },
-    { q: 'Where is your Saskatoon office?', a: 'Unit 400 – 111 2nd Avenue South, Saskatoon, SK S7K 1K6. Call (306) 881-0341, Monday to Friday, 8 AM to 5 PM.' },
+    { q: 'Where is your Saskatoon office?', a: 'Unit 400 – 111 2nd Avenue South, Saskatoon, SK S7K 1K6. Call (306) 881-0341.' },
   ],
   '/regina-office-equipment': [
     { q: 'Do you work with businesses in Regina?', a: 'Yes. We are based in Saskatoon and quote, deliver, install and support equipment for Regina offices.' },
@@ -151,7 +151,7 @@ export const pageFaqs = {
     { q: 'How long is a managed print agreement?', a: 'Most agreements run 36, 48 or 60 months to match the equipment lease. Ask us about other terms.' },
   ],
   '/office-equipment': [
-    { q: 'Do you sell new or refurbished equipment?', a: 'Both. New Kyocera and HP equipment comes with the full manufacturer warranty. Refurbished units are rebuilt and tested in our shop and come with a 90-day Vonex warranty.' },
+    { q: 'Do you sell new or refurbished equipment?', a: 'Both. New equipment comes with the full manufacturer warranty. Refurbished units are rebuilt and tested in our shop and come with a 90-day Vonex warranty.' },
     { q: 'Which brands do you sell?', a: 'We are an authorized Kyocera, HP, Xerox and Zebra dealer. We also service and supply toner for Canon, Konica Minolta, Lexmark, Brother and more.' },
     { q: 'Is installation and training included?', a: 'Yes. We deliver the equipment, connect it to your network, set up scanning and show your staff how to use it.' },
     { q: 'Can I lease instead of buying?', a: 'Yes. Leases run on 36, 48 or 60 month terms, and service and toner can be added on a managed print plan.' },
@@ -183,7 +183,7 @@ export const pageFaqs = {
   ],
   '/blog/kyocera-vs-konica-minolta': [
     { q: 'Is Kyocera or Konica Minolta more reliable?', a: 'Both make durable business machines. Many Kyocera models are built around long-life components, so there are fewer parts to replace, which helps uptime. In practice, how well a copier is maintained and how quickly it is serviced matter more than the badge.' },
-    { q: 'Which has lower running costs?', a: 'For everyday printing, Kyocera ECOSYS and TASKalfa devices are usually among the lowest cost per page because of their long-life components. Always compare quotes for the specific models at your monthly volume, including service.' },
+    { q: 'Which has lower running costs?', a: 'For everyday printing, Kyocera ECOSYS and TASKalfa devices use long-life components, which helps keep running costs down. Always compare quotes for the specific models at your monthly volume, including service.' },
     { q: 'Can Vonex service both brands?', a: 'Yes. We are an authorized Kyocera dealer, and we repair and maintain Konica Minolta bizhub equipment in Saskatoon and Regina.' },
   ],
   '/blog/copier-dealer-closed-what-to-do': [
@@ -241,8 +241,8 @@ export const pageFaqs = {
     a: "Yes. We offer leases on 36, 48 or 60 month terms, plus cost-per-page managed print plans tailored to your budget and volume.",
   },
   {
-    q: "What makes Kyocera cheaper in the long run?",
-    a: "Kyocera's long-life components and efficient ECOSYS design reduce maintenance and consumable costs, lowering total cost of ownership compared to many other brands.",
+    q: "How does Kyocera ECOSYS affect running costs?",
+    a: "ECOSYS devices use long-life components, so there are fewer parts to replace. We compare actual costs for your print volume in a free print audit.",
   },
   {
     q: "Do you offer a print audit or ROI analysis?",

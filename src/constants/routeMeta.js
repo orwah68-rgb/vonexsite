@@ -35,7 +35,7 @@ export const routeMeta = {
     description: 'Copier repair and photocopier service in Saskatoon & Regina. Onsite printer repair for Canon, Konica Minolta, Kyocera and HP. (306) 881-0341.',
   },
   '/managed-print': {
-    title: 'Managed Print Services Saskatoon | Vonex',
+    title: 'Managed Print Services Saskatoon & Regina | Vonex',
     description: 'One monthly cost for printers, toner, service and parts. Automatic toner, local support and a free print assessment. (306) 881-0341.',
   },
   '/office-equipment': {
@@ -125,7 +125,7 @@ export const routeMeta = {
     description: 'The current Kyocera line-up: ECOSYS printers, TASKalfa colour and black-and-white copiers and production systems. Buy, lease or rent in Saskatoon & Regina.',
   },
   '/used-copiers-saskatoon': {
-    title: 'Used & Refurbished Copiers for Sale | Saskatoon & Regina',
+    title: 'Used Copiers Saskatoon & Regina | Vonex',
     description: 'Refurbished copiers, printers and scanners to buy, lease or rent. Rebuilt and tested in Saskatoon, installed by our team, with a 90-day Vonex warranty.',
   },
   '/konica-minolta-copier-repair': {
@@ -141,7 +141,7 @@ export const routeMeta = {
     description: 'Unhappy with your copier company? Free review of your lease and service contract, every brand serviced, and we handle the changeover.',
   },
   '/blog/kyocera-vs-konica-minolta': {
-    title: 'Kyocera vs Konica Minolta: Which Copier Is Right for You?',
+    title: 'Kyocera vs Konica Minolta Copiers | Vonex',
     description: 'Kyocera TASKalfa or Konica Minolta bizhub? How they compare on running cost, colour, scanning, reliability and service for business use.',
   },
   '/blog/konica-minolta-vs-canon': {
@@ -175,7 +175,7 @@ export const routeMeta = {
   },
   '/about': {
     title: 'About Us: Saskatoon Copier Team | Vonex',
-    description: 'Locally owned in Saskatoon since 2023. Authorized dealer for Kyocera, HP, Xerox and Zebra. Sales, leasing, repair and supplies.',
+    description: 'Locally owned in Saskatoon. Authorized dealer for Kyocera, HP, Xerox and Zebra. Sales, leasing, repair and supplies.',
   },
   '/contact': {
     title: 'Contact Vonex | Saskatoon | (306) 881-0341',
@@ -206,7 +206,7 @@ export const routeMeta = {
     description: 'A practical guide for Saskatchewan small business owners: the right machine, a service agreement and a lease that makes financial sense.',
   },
   '/blog/konica-minolta-vs-hp-printer-comparison': {
-    title: 'Konica Minolta vs HP for Business: Which to Choose?',
+    title: 'Konica Minolta vs HP for Business | Vonex',
     description: 'Konica Minolta bizhub or HP LaserJet? How the two compare on cost per page, print quality, security and service for business use.',
   },
   '/blog/reduce-printing-costs-saskatchewan-business': {

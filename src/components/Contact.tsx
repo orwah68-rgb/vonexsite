@@ -73,7 +73,7 @@ export default function Contact() {
   return (
     <>
       <PageHero
-        eyebrow="Mon–Fri, 8 AM – 5 PM · Saskatoon"
+        eyebrow="Saskatoon · Regina · Area"
         title="Contact Vonex Business Solutions"
         subtitle="Call, email or send the form below. We reply within one business day."
         ctaLabel="Send Us a Message"
@@ -105,7 +105,6 @@ export default function Contact() {
                       >
                         (306) 881-0341
                       </a>
-                      <p className="text-gray-600">Mon–Fri, 8:00 AM – 5:00 PM</p>
                     </div>
                   </div>
 
@@ -355,7 +354,7 @@ export default function Contact() {
                       </button>
 
                       <p className="text-xs lg:text-sm text-gray-500 text-center">
-                        Prefer to talk? Call (306) 881-0341, Mon–Fri 8–5.
+                        Prefer to talk? Call (306) 881-0341.
                       </p>
                     </form>
                   </>

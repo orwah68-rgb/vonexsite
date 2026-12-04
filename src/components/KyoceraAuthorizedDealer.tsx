@@ -45,8 +45,8 @@ const services = [
 ];
 
 const whyKyoceraBullets = [
-  "Lower total printing costs with Kyocera ECOSYS technology",
-  "Long-life components and reduced maintenance needs",
+  "Kyocera ECOSYS printers and multifunction devices",
+  "Long-life components, so fewer parts to replace",
   "Local Kyocera service and genuine parts",
   "Fast local repair and support in Saskatoon",
   "Service in Saskatoon, Regina and surrounding areas",
@@ -54,7 +54,7 @@ const whyKyoceraBullets = [
 ];
 
 const products = [
-  { icon: Printer,  title: "ECOSYS Series",                 description: "Energy-efficient desktop and workgroup printers built for low total cost of ownership and long-life components." },
+  { icon: Printer,  title: "ECOSYS Series",                 description: "Energy-efficient desktop and workgroup printers built with long-life components." },
   { icon: Copy,     title: "TASKalfa Series",               description: "Workgroup and production-class multifunction devices for high-volume color and B&W environments." },
   { icon: Zap,      title: "Nova Series",                   description: "Kyocera's latest generation of smart MFPs with enhanced connectivity, intuitive touchscreens, and cloud-ready workflows." },
   { icon: Palette,  title: "Color Multifunction Systems",   description: "Professional color MFPs for marketing, legal, design, and high-visibility documents." },
@@ -315,9 +315,8 @@ export default function KyoceraAuthorizedDealer() {
           <div className="mb-20">
             <h2 className="text-4xl font-bold text-gray-900 text-center mb-6">Why Choose Kyocera From Vonex?</h2>
             <p className="text-xl text-gray-600 text-center max-w-3xl mx-auto mb-12 leading-relaxed">
-              Kyocera's ECOSYS systems are built for low total cost of ownership, long-life components, and
-              environmental efficiency. Combined with Vonex's local service in Saskatoon and Regina and managed print
-              expertise, you get lower printing costs and fewer interruptions.
+              Kyocera ECOSYS systems use long-life components. Vonex adds local service in Saskatoon and Regina,
+              genuine supplies and managed print.
             </p>
             <div className="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto">
               {whyKyoceraBullets.map((item, i) => (
@@ -408,8 +407,8 @@ export default function KyoceraAuthorizedDealer() {
                 <div className="inline-flex items-center justify-center w-14 h-14 bg-primary-100 rounded-xl mb-6">
                   <DollarSign className="h-7 w-7 text-primary-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-4">Lower Total Cost of Ownership</h3>
-                <p className="text-gray-600 leading-relaxed">Kyocera's reliability and efficiency reduce maintenance costs, downtime, and supply expenses compared to competing solutions.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-4">Long-Life Design</h3>
+                <p className="text-gray-600 leading-relaxed">Long-life drums and components mean fewer parts to replace on ECOSYS devices.</p>
               </div>
               <div className="bg-white border-2 border-primary-200 rounded-2xl p-10 card-hover">
                 <div className="inline-flex items-center justify-center w-14 h-14 bg-primary-100 rounded-xl mb-6">
@@ -423,7 +422,7 @@ export default function KyoceraAuthorizedDealer() {
                   <Leaf className="h-7 w-7 text-primary-600" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Sustainability & Efficiency</h3>
-                <p className="text-gray-600 leading-relaxed">ECOSYS technology cuts energy consumption and waste. Reduce your environmental footprint while cutting operational costs.</p>
+                <p className="text-gray-600 leading-relaxed">Long-life components mean fewer parts thrown away.</p>
               </div>
             </div>
           </div>
@@ -431,10 +430,10 @@ export default function KyoceraAuthorizedDealer() {
           {/* ── FREE PRINT AUDIT ── */}
           <div className="bg-primary-50 rounded-3xl p-12 mb-20">
             <div className="max-w-3xl mx-auto text-center">
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">Free Print Audit: See How Much You Can Save With Kyocera</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">Free Print Audit: Compare Your Printing Costs</h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-8">
                 Claim a no-obligation print audit. We'll analyze your current print volume, costs, and devices,
-                then show you exactly how much you can save switching to Kyocera with Vonex's managed print services.
+                then show you how a Kyocera plan compares with Vonex's managed print services.
               </p>
               <ul className="space-y-3 text-left inline-block mb-10">
                 {auditBullets.map((b, i) => <CheckItem key={i} text={b} />)}
@@ -555,7 +554,7 @@ export default function KyoceraAuthorizedDealer() {
       </div>
     </>
       <CtaBand
-        title="Ready to Lower Your Printing Costs With Kyocera?"
+        title="Ready to Review Your Printing Costs?"
         text="Request your free Kyocera print audit, or ask about demo units. We'll show you the right model and a clear monthly cost."
         ctaLabel="Request Free Print Audit"
         ctaHref="#request-quote"

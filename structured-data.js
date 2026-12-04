@@ -23,7 +23,6 @@ const baseOrganization = {
   ],
   "telephone": "+1-306-881-0341",
   "email": "info@vonex.ca",
-  "foundingDate": "2023",
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",

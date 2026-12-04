@@ -37,8 +37,8 @@ const services = [
   {
     icon: Shield,
     title: 'Warranty Repairs',
-    response: '1–2 business days',
-    text: 'Warranty work on the Kyocera and HP equipment we sell, and warranty-compliant repairs on other brands.',
+    response: 'Covered repairs',
+    text: 'Warranty work on the Kyocera, HP, Xerox and Zebra equipment we sell, and warranty-compliant repairs on other brands.',
     points: ['Keeps your manufacturer warranty valid', 'No charge for covered repairs', 'Genuine OEM parts'],
   },
 ];

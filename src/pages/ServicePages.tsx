@@ -38,7 +38,7 @@ const usedCopiers: CityPageContent = {
   },
   cardsHeading: 'Buy, lease or rent',
   cards: [
-    { title: 'Buy', text: 'The lowest total cost if you plan to keep the machine for several years. Add a maintenance contract for set response times.' },
+    { title: 'Buy', text: 'Often makes sense if you plan to keep the machine for several years. Add a maintenance contract for set response times.' },
     { title: 'Lease', text: 'Spread the cost into a monthly payment. Add service and toner on a managed print plan so it is all on one invoice.' },
     { title: 'Rent', text: 'Need a copier for a project, an audit, an election or a temporary site? Rent by the day, week or month.' },
   ],

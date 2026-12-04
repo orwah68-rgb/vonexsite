@@ -300,7 +300,7 @@ const officeEquipmentRegina: CityPageContent = {
     'Copier and printer sales, leasing, rental, repair and managed print for Regina businesses, supported by our Saskatoon team.',
   ctaLabel: 'Get a Regina Quote',
   ctaService: 'equipment-lease',
-  points: ['Kyocera & HP dealer', 'Lease 36, 48 or 60 months', 'Repair for all major brands', 'Delivery to Regina'],
+  points: ['Kyocera, HP, Xerox & Zebra dealer', 'Lease 36, 48 or 60 months', 'Repair for all major brands', 'Delivery to Regina'],
   intro: {
     heading: 'Office print equipment for Regina businesses',
     paragraphs: [

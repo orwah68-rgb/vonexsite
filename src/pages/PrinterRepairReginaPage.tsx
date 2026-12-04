@@ -20,7 +20,7 @@ const services = [
   {
     icon: Shield,
     title: "Warranty Service",
-    description: "Warranty repairs on Kyocera and HP, and warranty-compliant service on other brands",
+    description: "Warranty repairs on Kyocera, HP, Xerox and Zebra, and warranty-compliant service on other brands",
     features: ["Local onsite technicians", "Genuine OEM parts", "Warranty compliance", "Full diagnostics"]
   }
 ];

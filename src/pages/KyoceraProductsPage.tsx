@@ -42,7 +42,7 @@ const groups: Group[] = [
     title: 'Black & White Multifunction Copiers',
     icon: Building2,
     intro: 'Fast, low-cost black-and-white printing, copying and scanning, from desktop units for small teams to high-volume department copiers.',
-    bestFor: 'Offices that mostly print and scan documents and want the lowest cost per page.',
+    bestFor: 'Offices that mostly print and scan documents and want to keep cost per page down.',
     series: [
       { name: 'MA2000w', paper: 'Up to 8.5" × 14"', model: 'MA2000w', img: '/kyocera-ma2000w.webp' },
       { name: 'ECOSYS MA3500wfx / MA4000x / MA4000wfx / MA4000wifx', paper: 'Up to 8.5" × 14"', model: 'ECOSYS_MA3500wfx_MA4000x_MA4000wfx_MA4000wifx', img: '/kyocera-ma4000wifx.webp', shop: shopProduct('kyocera-42ppm-mono-mfp-ma4000wfx') },
